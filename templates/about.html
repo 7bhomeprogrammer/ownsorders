@@ -1,0 +1,153 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Azatbek Saliev — Портфолио</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Saliev Azatbek</h1>
+      <button id="nav-toggle" aria-label="Открыть меню">☰</button>
+      <nav class="nav" id="main-nav">
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#certificates">Сертификаты</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card hero-card">
+      <div class="hero-copy">
+        <span class="eyebrow">Привет, я Азатбек</span>
+        <h2>Разработчик с 2 годами опыта</h2>
+        <p>Начал программирование 29 мая 2024 года. Сейчас я создаю Telegram-ботов, веб-приложения и инфраструктуру для стабильных проектов.</p>
+        <div class="stats-grid">
+          <div>
+            <strong>2 года</strong>
+            <span>опыта с 2024</span>
+          </div>
+          <div>
+            <strong>Nukus Tools</strong>
+            <span>@magazinkarzbot</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-glow"></div>
+        <div class="panel-content">
+          <img src="{{ url_for('serve_image', filename='me.jpg') }}" alt="Фото Azatбек" class="profile-photo">
+          <div class="panel-label">Telegram-бот</div>
+          <p>Создал и поддерживаю бота для магазина с управлением заказами и уведомлениями.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="card glass-card">
+      <h3>Языки и инструменты</h3>
+      <div class="chip-grid">
+        <span>Python</span>
+        <span>JavaScript</span>
+        <span>HTML</span>
+        <span>Docker</span>
+        <span>Node.js</span>
+        <span>Gitbash</span>
+        <span>Cursor</span>
+        <span>Antigravity</span>
+        <span>Railway</span>
+        <span>Netlify</span>
+        <span>PythonAnywhere</span>
+      </div>
+      <p class="skills-note">Я работаю с web-технологиями, ботами и облачным развертыванием приложений.</p>
+    </section>
+
+    <section id="projects" class="card glass-card projects-section">
+      <h3>Проекты</h3>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-header">
+            <h4>Nukus Tools</h4>
+            <span>Telegram-бот</span>
+          </div>
+          <p>Telegram-бот @magazinkarzbot для магазина с автоматизацией заказа, уведомлениями и управлением товаром.</p>
+        </article>
+        <article class="project-card">
+          <div class="project-header">
+            <h4>Кино сайт</h4>
+            <span>В разработке</span>
+          </div>
+          <p>Проект для любителей кино, с рекомендательным интерфейсом и удобным просмотром.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="certificates" class="card glass-card">
+      <div class="section-heading">
+        <span class="eyebrow">Сертификаты</span>
+        <h3>Международные сертификаты</h3>
+      </div>
+      <div class="certificate-grid">
+        <article class="certificate-card">
+          <img src="{{ url_for('serve_image', filename='image.png') }}" alt="Coursera certificate Django for Everybody" class="cert-thumb" data-caption="Coursera — Django for Everybody">
+          <div class="certificate-content">
+            <h4>Coursera — Django for Everybody</h4>
+            <p>Сертификат по веб-разработке на Python и Django с акцентом на создание надежных веб-приложений.</p>
+            <a href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Открыть Coursera</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card glass-card contact-section">
+      <h3>Контакты</h3>
+      <div class="contact-columns">
+        <form id="contact-form" class="contact-form">
+          <label>
+            Имя
+            <input type="text" name="name" required placeholder="Ваше имя">
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="example@mail.com">
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" required placeholder="+998...">
+          </label>
+          <label>
+            Telegram
+            <input type="text" name="telegram" required placeholder="@username">
+          </label>
+          <label>
+            Сообщение
+            <textarea name="message" rows="4" placeholder="Ваше сообщение"></textarea>
+          </label>
+          <button type="submit">Отправить сообщение</button>
+          <p id="form-status" class="form-status"></p>
+        </form>
+        <div class="contact-info">
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:salievazatbek9@gmail.com">salievazatbek9@gmail.com</a></li>
+            <li>Телефон: <span class="muted">+998917981214</span></li>
+            <li>Telegram: <a href="https://t.me/coderman14">@coderman14</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© Azatbek Saliev</div>
+    </div>
+  </footer>
+  <script src="{{ url_for('static', filename='script/script.js') }}"></script>
+</body>
+</html>
